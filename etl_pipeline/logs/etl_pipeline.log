@@ -1,0 +1,35 @@
+2026-07-15 17:40:26 | INFO     | pipeline | ============================================================
+2026-07-15 17:40:26 | INFO     | pipeline | ETL PIPELINE START
+2026-07-15 17:40:26 | INFO     | pipeline | ============================================================
+2026-07-15 17:40:26 | INFO     | extract | Extracting data from C:\Users\yekka\OneDrive\Desktop\datapipeline\etl_pipeline\data\raw\sales_raw.csv
+2026-07-15 17:40:26 | INFO     | extract | Extracted 508 raw rows, 7 columns
+2026-07-15 17:40:26 | INFO     | pipeline | [EXTRACT] done in 0.01s -> 508 rows
+2026-07-15 17:40:26 | INFO     | transform | Starting transform on 508 rows
+2026-07-15 17:40:26 | WARNING  | transform | Dropped 11 rows with unparseable order_date
+2026-07-15 17:40:26 | WARNING  | transform | Dropped 150 rows with invalid quantity/price
+2026-07-15 17:40:26 | WARNING  | transform | Dropped 2 exact duplicate rows
+2026-07-15 17:40:26 | INFO     | transform | Transform complete: 508 -> 345 rows (163 removed, 32.1% rejected)
+2026-07-15 17:40:26 | INFO     | pipeline | [TRANSFORM] done in 0.02s -> 345 rows
+2026-07-15 17:40:26 | INFO     | load | Loading 345 rows into C:\Users\yekka\OneDrive\Desktop\datapipeline\etl_pipeline\warehouse.db (table: sales_fact)
+2026-07-15 17:40:26 | INFO     | load | Load verified: 345 rows in sales_fact
+2026-07-15 17:40:26 | INFO     | load | Wrote processed snapshot to C:\Users\yekka\OneDrive\Desktop\datapipeline\etl_pipeline\data\processed\sales_fact.csv
+2026-07-15 17:40:26 | INFO     | pipeline | [LOAD] done in 0.02s
+2026-07-15 17:40:26 | INFO     | pipeline | ============================================================
+2026-07-15 17:40:26 | INFO     | pipeline | ETL PIPELINE SUCCESS — completed in 0.05s
+2026-07-15 17:40:26 | INFO     | pipeline |   Rows extracted:  508
+2026-07-15 17:40:26 | INFO     | pipeline |   Rows loaded:     345
+2026-07-15 17:40:26 | INFO     | pipeline |   Rows rejected:   163
+2026-07-15 17:40:26 | INFO     | pipeline | ============================================================
+2026-07-15 17:40:38 | INFO     | transform | Starting transform on 2 rows
+2026-07-15 17:40:38 | WARNING  | transform | Dropped 1 rows with missing customer_name
+2026-07-15 17:40:38 | INFO     | transform | Transform complete: 2 -> 1 rows (1 removed, 50.0% rejected)
+2026-07-15 17:40:38 | INFO     | transform | Starting transform on 2 rows
+2026-07-15 17:40:38 | WARNING  | transform | Dropped 1 rows with invalid quantity/price
+2026-07-15 17:40:38 | INFO     | transform | Transform complete: 2 -> 1 rows (1 removed, 50.0% rejected)
+2026-07-15 17:40:38 | INFO     | transform | Starting transform on 2 rows
+2026-07-15 17:40:38 | WARNING  | transform | Dropped 1 exact duplicate rows
+2026-07-15 17:40:38 | INFO     | transform | Transform complete: 2 -> 1 rows (1 removed, 50.0% rejected)
+2026-07-15 17:40:38 | INFO     | transform | Starting transform on 1 rows
+2026-07-15 17:40:38 | INFO     | transform | Transform complete: 1 -> 1 rows (0 removed, 0.0% rejected)
+2026-07-15 17:40:38 | INFO     | transform | Starting transform on 1 rows
+2026-07-15 17:40:38 | INFO     | transform | Transform complete: 1 -> 1 rows (0 removed, 0.0% rejected)
